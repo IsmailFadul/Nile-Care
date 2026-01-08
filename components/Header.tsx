@@ -3,7 +3,7 @@ import Center from "./Center";
 
 export default function Header() {
   return (
-    <header className="bg-sky-500 ">
+    <header className="bg-blue-600 ">
       <Center>
         <div className="flex justify-between p-2">
           <Link href={"/"}>Neil Care</Link>
